@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=9">
+<link rel="stylesheet" href="assets/site.css?v=10">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Does it cost anything to work with you as a buyer?","acceptedAnswer":{"@type":"Answer","text":"Buyer representation terms are agreed in writing up front before we tour homes, and in many transactions the seller offers compensation toward your agent's fee. We'll walk through exactly how it works in plain English at our first conversation, no surprises."}},
@@ -79,7 +79,40 @@
   </div>
 </section>
 
-<section>
+<section id="calculator">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Run the Numbers</div><h2>Mortgage calculator</h2><p>Sketch out a monthly payment before you fall in love with a listing.</p></div>
+    <div class="calc">
+      <div class="calc-grid">
+        <div class="calc-fields">
+          <div class="calc-field wide"><label for="mc-price">Home price</label><div class="inwrap"><span>$</span><input id="mc-price" type="text" inputmode="decimal" value="400,000" autocomplete="off"></div></div>
+          <div class="calc-field"><label for="mc-down">Down payment</label><div class="inwrap"><input id="mc-down" type="text" inputmode="decimal" value="10" autocomplete="off"><span>%</span></div><div class="calc-hint" id="mc-downhint">= $40,000</div></div>
+          <div class="calc-field"><label for="mc-rate">Interest rate</label><div class="inwrap"><input id="mc-rate" type="text" inputmode="decimal" value="6.5" autocomplete="off"><span>%</span></div><div class="calc-hint">Your lender sets this</div></div>
+          <div class="calc-field"><label for="mc-term">Loan term</label><div class="inwrap"><select id="mc-term"><option value="30" selected>30 years</option><option value="20">20 years</option><option value="15">15 years</option></select></div></div>
+          <div class="calc-field"><label for="mc-hoa">HOA dues (monthly)</label><div class="inwrap"><span>$</span><input id="mc-hoa" type="text" inputmode="decimal" value="0" autocomplete="off"></div></div>
+          <div class="calc-field"><label for="mc-tax">Property tax (yearly)</label><div class="inwrap"><span>$</span><input id="mc-tax" type="text" inputmode="decimal" value="4,800" autocomplete="off"></div></div>
+          <div class="calc-field"><label for="mc-ins">Home insurance (yearly)</label><div class="inwrap"><span>$</span><input id="mc-ins" type="text" inputmode="decimal" value="1,800" autocomplete="off"></div></div>
+        </div>
+        <div class="calc-out">
+          <div class="calc-label">Estimated monthly payment</div>
+          <div class="calc-total"><span id="mc-total">$0</span><em>/mo</em></div>
+          <ul class="calc-break">
+            <li><span>Principal &amp; interest</span><strong id="mc-pi">$0</strong></li>
+            <li><span>Property tax</span><strong id="mc-taxmo">$0</strong></li>
+            <li><span>Home insurance</span><strong id="mc-insmo">$0</strong></li>
+            <li id="mc-hoarow" hidden><span>HOA dues</span><strong id="mc-hoamo">$0</strong></li>
+            <li id="mc-pmirow" hidden><span>Mortgage insurance (est.)</span><strong id="mc-pmi">$0</strong></li>
+          </ul>
+          <div class="calc-loan" id="mc-loan">Loan amount: $360,000</div>
+          <a class="btn btn-gold" href="contact.html">Talk Through the Numbers</a>
+        </div>
+      </div>
+      <p class="calc-fine">Estimates for planning only, not a loan offer, rate quote, or approval. Actual rates, taxes, insurance, and mortgage insurance vary by property, lender, and credit. Ask me anytime and I'll connect you with a trusted local lender for exact numbers.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
   <div class="wrap">
     <div class="sec-head"><div class="eyebrow">Communities</div><h2>Where do you want to land?</h2></div>
     <div class="cards">
@@ -154,5 +187,39 @@
   <a href="home-value.html">Home Value</a>
 </nav>
 <script src="assets/site.js"></script>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var usd=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});
+  function num(id){var v=parseFloat($(id).value.replace(/[^0-9.]/g,''));return isFinite(v)&&v>0?v:0}
+  function calc(){
+    var price=num('mc-price'),downPct=Math.min(num('mc-down'),100),rate=num('mc-rate'),
+        years=parseInt($('mc-term').value,10),tax=num('mc-tax'),ins=num('mc-ins'),hoa=num('mc-hoa');
+    var down=price*downPct/100,loan=Math.max(price-down,0),n=years*12,r=rate/100/12;
+    var pi=loan>0?(r>0?loan*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1):loan/n):0;
+    var pmi=(downPct<20&&loan>0)?loan*0.0055/12:0;
+    var total=pi+tax/12+ins/12+hoa+pmi;
+    $('mc-downhint').textContent='= '+usd.format(down);
+    $('mc-total').textContent=usd.format(total);
+    $('mc-pi').textContent=usd.format(pi);
+    $('mc-taxmo').textContent=usd.format(tax/12);
+    $('mc-insmo').textContent=usd.format(ins/12);
+    $('mc-hoamo').textContent=usd.format(hoa);
+    $('mc-hoarow').hidden=hoa<=0;
+    $('mc-pmi').textContent=usd.format(pmi);
+    $('mc-pmirow').hidden=pmi<=0;
+    $('mc-loan').textContent='Loan amount: '+usd.format(loan);
+  }
+  function fmtField(id){var v=num(id);if(v>0)$(id).value=new Intl.NumberFormat('en-US').format(v)}
+  ['mc-price','mc-down','mc-rate','mc-tax','mc-ins','mc-hoa'].forEach(function(id){
+    $(id).addEventListener('input',calc);
+  });
+  ['mc-price','mc-tax','mc-ins','mc-hoa'].forEach(function(id){
+    $(id).addEventListener('blur',function(){fmtField(id);calc()});
+  });
+  $('mc-term').addEventListener('change',calc);
+  calc();
+})();
+</script>
 </body>
 </html>

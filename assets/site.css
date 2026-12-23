@@ -184,6 +184,30 @@ a.card{display:block;text-decoration:none;color:var(--ink)}
 .contact-meta{font-size:.85rem;color:var(--ink-soft);line-height:1.9}
 .contact-meta a{color:var(--gold-deep);text-decoration:none}
 
+/* ===== mortgage calculator ===== */
+.calc{background:#fff;border:1px solid var(--line);border-radius:20px;max-width:920px;margin:0 auto;padding:34px 28px;box-shadow:0 18px 48px rgba(21,21,21,.08)}
+.calc-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:start}
+.calc-fields{display:grid;grid-template-columns:1fr 1fr;gap:16px 14px}
+.calc-field.wide{grid-column:1/-1}
+.calc-field label{display:block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px}
+.inwrap{display:flex;align-items:center;gap:4px;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:0 12px}
+.inwrap:focus-within{border-color:var(--gold-deep)}
+.inwrap span{color:var(--ink-soft);font-size:.95rem;flex:none}
+.inwrap input,.inwrap select{width:100%;min-width:0;border:0;background:none;font:inherit;font-size:1.02rem;font-weight:400;padding:11px 2px;color:var(--ink);outline:none;appearance:none;-webkit-appearance:none}
+.calc-hint{font-size:.78rem;color:var(--ink-soft);margin-top:5px}
+.calc-out{background:var(--ink);color:var(--cream);border-radius:16px;padding:26px 24px}
+.calc-label{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.calc-total{font-family:var(--serif);font-size:clamp(2.3rem,6vw,2.9rem);font-weight:600;line-height:1.15;margin:4px 0 14px}
+.calc-total em{font-style:normal;font-size:1.05rem;font-family:var(--sans);font-weight:300;color:#d4ccbe}
+.calc-break{list-style:none;border-top:1px solid rgba(243,237,226,.16);margin-bottom:14px}
+.calc-break li{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid rgba(243,237,226,.16);font-size:.9rem;color:#d4ccbe}
+.calc-break li[hidden]{display:none}
+.calc-break strong{font-weight:500;color:var(--cream)}
+.calc-loan{font-size:.82rem;color:#a69a8b;margin-bottom:18px}
+.calc-out .btn{display:block;width:100%;text-align:center}
+.calc-fine{margin-top:22px;font-size:.78rem;color:var(--ink-soft);max-width:76ch}
+@media(max-width:820px){.calc-grid{grid-template-columns:1fr}.calc{padding:26px 18px}}
+
 /* ===== sticky mobile bar ===== */
 .mbar{display:none}
 @media(max-width:720px){
