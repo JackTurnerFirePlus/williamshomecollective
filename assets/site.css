@@ -25,6 +25,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(243,237,226,.95);backdro
 .brand{text-decoration:none;color:var(--ink);line-height:1.15;margin-right:auto}
 .brand .b1{font-family:var(--serif);font-size:1.2rem;font-weight:600;letter-spacing:.04em;white-space:nowrap}
 .brand .b2{font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep)}
+.brand .b2 .brandname{text-transform:none}
 .navlinks{display:flex;gap:20px;list-style:none;align-items:center}
 .navlinks a{text-decoration:none;color:var(--ink-soft);font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;padding:4px 0;border-bottom:1px solid transparent}
 .navlinks a:hover{color:var(--gold-deep)}
