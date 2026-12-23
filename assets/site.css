@@ -101,12 +101,6 @@ section{padding:68px 20px}
 }
 
 /* ===== fact band ===== */
-.facts{background:var(--cream);border-bottom:1px solid var(--line);padding:34px 20px}
-.fact-grid{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.fact{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;text-align:center}
-.fact strong{display:block;font-family:var(--serif);font-size:1.25rem;font-weight:600;color:var(--ink)}
-.fact span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
-@media(max-width:900px){.fact-grid{grid-template-columns:repeat(2,1fr)}}
 
 /* ===== photo cards ===== */
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
