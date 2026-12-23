@@ -185,9 +185,8 @@ a.card{display:block;text-decoration:none;color:var(--ink)}
 /* ===== sticky mobile bar ===== */
 .mbar{display:none}
 @media(max-width:720px){
-  .mbar{position:fixed;bottom:0;left:0;right:0;z-index:60;display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:1px;background:var(--line);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+  .mbar{position:fixed;bottom:0;left:0;right:0;z-index:60;display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--line);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
   .mbar a{display:flex;align-items:center;justify-content:center;gap:6px;background:#fff;color:var(--ink);text-decoration:none;font-size:.78rem;letter-spacing:.06em;padding:14px 6px}
-  .mbar a.mv{background:var(--ink);color:#fff}
   body{padding-bottom:52px}
   footer{padding-bottom:70px}
 }
