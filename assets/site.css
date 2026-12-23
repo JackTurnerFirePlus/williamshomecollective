@@ -5,7 +5,7 @@
   --cream:#f3ede2;
   --sand:#eae2d2;
   --card:#ffffff;
-  --gold:#d8a87c;
+  --gold:#a3b6c2;
   --gold-deep:#647580;
   --mushroom:#a69a8b;
   --line:#dcd2c2;
@@ -97,7 +97,7 @@ section{padding:68px 20px}
 .hero.plain h1{margin:0;font-size:clamp(1.7rem,4.5vw,2.4rem)}
 .hero.plain+section{padding-top:44px}
 .hero h1{text-shadow:0 2px 24px rgba(21,21,21,.75)}
-.hero h1 em{color:#d8a87c}
+.hero h1 em{color:#a3b6c2}
 .hero p{color:#f0e9dc;max-width:52ch;margin-bottom:26px;font-size:1.04rem;text-shadow:0 1px 16px rgba(21,21,21,.7)}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px}
 @media(max-width:720px){
