@@ -55,7 +55,6 @@ header{position:sticky;top:0;z-index:50;background:rgba(243,237,226,.95);backdro
 .drawer-links a span{font-family:var(--sans);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mushroom);display:block}
 .drawer-links a.on{color:var(--gold)}
 .drawer-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
-.drawer-btns .btn{border-color:rgba(243,237,226,.4);color:var(--cream)}
 .drawer-foot{margin-top:auto;padding-top:28px;font-size:.75rem;color:#a69a8b;letter-spacing:.06em}
 
 /* ===== buttons ===== */
@@ -68,8 +67,6 @@ header{position:sticky;top:0;z-index:50;background:rgba(243,237,226,.95);backdro
 .btn-gold:hover{background:#4d5a63}
 .btn-cream{background:var(--cream);color:var(--ink)}
 .btn-cream:hover{background:#fff}
-.btn-oline{border:1px solid rgba(243,237,226,.65);color:var(--cream)}
-.btn-oline:hover{background:var(--cream);color:var(--ink)}
 
 /* ===== type ===== */
 .eyebrow{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:14px}
