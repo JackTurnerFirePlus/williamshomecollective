@@ -3,23 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kansas Communities | Overland Park, Olathe, Leawood & More</title>
-<meta name="description" content="Explore Kansas communities with a local real estate agent: Overland Park, Olathe, Lenexa, Leawood, Shawnee, Prairie Village, Miami County, and Kansas City, Kansas.">
+<title>Kansas Community Guides &amp; Map | Overland Park, Olathe, Leawood &amp; More</title>
+<meta name="description" content="Explore Kansas communities on an interactive map, with local guides to schools, neighborhoods, shops, and restaurants in Overland Park, Olathe, Lenexa, Leawood, Shawnee, Prairie Village, Miami County, and Kansas City, Kansas.">
 <link rel="canonical" href="https://williamshomecollective.com/communities.html">
 <meta property="og:site_name" content="Williams Home Collective">
-<meta property="og:title" content="Kansas Communities | Overland Park, Olathe, Leawood & More">
-<meta property="og:description" content="Explore Kansas communities with a local real estate agent: Overland Park, Olathe, Lenexa, Leawood, Shawnee, Prairie Village, Miami County, and Kansas City, Kansas.">
+<meta property="og:title" content="Kansas Community Guides &amp; Map | Overland Park, Olathe, Leawood &amp; More">
+<meta property="og:description" content="Explore Kansas communities on an interactive map, with local guides to schools, neighborhoods, shops, and restaurants in Overland Park, Olathe, Lenexa, Leawood, Shawnee, Prairie Village, Miami County, and Kansas City, Kansas.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://williamshomecollective.com/communities.html">
 <meta property="og:image" content="https://williamshomecollective.com/assets/og-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Kansas Communities | Overland Park, Olathe, Leawood & More">
+<meta name="twitter:title" content="Kansas Community Guides &amp; Map | Overland Park, Olathe, Leawood &amp; More">
 <meta name="twitter:image" content="https://williamshomecollective.com/assets/og-card.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232b2723'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23c9a96a' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=12">
+<link rel="stylesheet" href="assets/leaflet/leaflet.css">
+<link rel="stylesheet" href="assets/site.css?v=13">
 
 </head>
 <body>
@@ -58,113 +59,272 @@
   </div>
 </div>
 
-<section>
+<section id="map">
   <div class="wrap">
-    <div class="cards two">
-      <div class="ccard" id="overland-park">
-  <span class="btn btn-gold btn-sheer">Overland Park</span>
-  <p>Blue Valley and Shawnee Mission schools, parks, and some of the metro's most sought-after neighborhoods, from established streets to new builds in south OP.</p><a class="pc-go" href="contact.html">Ask Ashlee About Overland Park &rarr;</a>
-  <div class="csearch">
-    <div class="cs-label">Search homes for sale</div>
-    <form class="cs-form" data-area="Overland-Park_KS">
-      <select name="price" aria-label="Max price"><option value="">Any price</option><option value="300000">Under $300k</option><option value="400000">Under $400k</option><option value="500000">Under $500k</option><option value="650000">Under $650k</option><option value="800000">Under $800k</option><option value="1000000">Under $1M</option></select>
-      <select name="beds" aria-label="Minimum bedrooms"><option value="">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
-      <button class="btn btn-gold" type="submit">Search Listings</button>
-    </form>
-    <p class="cs-note">Opens current listings on Realtor.com in a new tab.</p>
+    <div class="sec-head">
+      <div class="eyebrow">Explore The Map</div>
+      <h2>Tap a pin, <em>meet a community.</em></h2>
+      <p>Every pin opens a local guide: the schools, the neighborhoods people ask about, where to shop, and where to eat.</p>
+    </div>
+    <div id="cmap" class="cmap" aria-label="Map of Kansas communities Ashlee serves"></div>
+    <div class="map-pills">
+      <a href="#overland-park">Overland Park</a>
+      <a href="#olathe">Olathe</a>
+      <a href="#lenexa">Lenexa</a>
+      <a href="#leawood">Leawood</a>
+      <a href="#shawnee">Shawnee</a>
+      <a href="#prairie-village">Prairie Village</a>
+      <a href="#miami-county">Miami County</a>
+      <a href="#kansas-city">Kansas City, KS</a>
+    </div>
+    <p class="map-note">School assignments vary by address and can change, always confirm directly with the district.</p>
   </div>
-</div>
-<div class="ccard" id="olathe">
-  <span class="btn btn-gold btn-sheer">Olathe</span>
-  <p>One of Kansas's fastest-growing cities, with room to breathe, the Olathe school district, and new construction alongside settled, friendly neighborhoods.</p><a class="pc-go" href="contact.html">Ask Ashlee About Olathe &rarr;</a>
-  <div class="csearch">
-    <div class="cs-label">Search homes for sale</div>
-    <form class="cs-form" data-area="Olathe_KS">
-      <select name="price" aria-label="Max price"><option value="">Any price</option><option value="300000">Under $300k</option><option value="400000">Under $400k</option><option value="500000">Under $500k</option><option value="650000">Under $650k</option><option value="800000">Under $800k</option><option value="1000000">Under $1M</option></select>
-      <select name="beds" aria-label="Minimum bedrooms"><option value="">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
-      <button class="btn btn-gold" type="submit">Search Listings</button>
-    </form>
-    <p class="cs-note">Opens current listings on Realtor.com in a new tab.</p>
+</section>
+
+<section class="guide tint" id="overland-park">
+  <div class="wrap">
+    <div class="g-head">
+      <div class="eyebrow">Community Guide</div>
+      <h2>Overland Park</h2>
+      <p>Blue Valley and Shawnee Mission schools, parks, and some of the metro's most sought-after neighborhoods, from established streets to new builds in south OP.</p>
+    </div>
+    <div class="g-grid">
+      <div class="g-card"><h3>Schools</h3><ul><li>Blue Valley Schools (USD 229)</li><li>Shawnee Mission School District (USD 512)</li><li>Johnson County Community College</li></ul></div>
+      <div class="g-card"><h3>Neighborhoods to know</h3><ul><li>Deer Creek</li><li>Lionsgate</li><li>Nottingham Forest</li><li>Mills Farm and south OP new builds</li></ul></div>
+      <div class="g-card"><h3>Shops &amp; errands</h3><ul><li>Oak Park Mall</li><li>Prairiefire and the Museum at Prairiefire</li><li>BluHawk</li><li>Downtown OP Farmers' Market</li></ul></div>
+      <div class="g-card"><h3>Food &amp; fun</h3><ul><li>Downtown Overland Park's restaurant row</li><li>Overland Park Arboretum &amp; Botanical Gardens</li><li>Deanna Rose Children's Farmstead</li></ul></div>
+    </div>
+    <div class="g-foot">
+      <div class="g-search">
+        <div class="cs-label">Search homes for sale</div>
+        <form class="cs-form" data-area="Overland-Park_KS">
+          <select name="price" aria-label="Max price"><option value="">Any price</option><option value="300000">Under $300k</option><option value="400000">Under $400k</option><option value="500000">Under $500k</option><option value="650000">Under $650k</option><option value="800000">Under $800k</option><option value="1000000">Under $1M</option></select>
+          <select name="beds" aria-label="Minimum bedrooms"><option value="">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
+          <button class="btn btn-gold" type="submit">Search Listings</button>
+        </form>
+        <p class="cs-note">Opens current listings on Realtor.com in a new tab.</p>
+      </div>
+      <div class="g-links">
+        <a class="pc-go" href="contact.html">Ask Ashlee About Overland Park &rarr;</a>
+        <a class="g-top" href="#map">&uarr; Back to the map</a>
+      </div>
+    </div>
   </div>
-</div>
-<div class="ccard" id="lenexa">
-  <span class="btn btn-gold btn-sheer">Lenexa</span>
-  <p>City Center energy with suburban comfort. A favorite for buyers who want restaurants, trails, and an easy commute in every direction.</p><a class="pc-go" href="contact.html">Ask Ashlee About Lenexa &rarr;</a>
-  <div class="csearch">
-    <div class="cs-label">Search homes for sale</div>
-    <form class="cs-form" data-area="Lenexa_KS">
-      <select name="price" aria-label="Max price"><option value="">Any price</option><option value="300000">Under $300k</option><option value="400000">Under $400k</option><option value="500000">Under $500k</option><option value="650000">Under $650k</option><option value="800000">Under $800k</option><option value="1000000">Under $1M</option></select>
-      <select name="beds" aria-label="Minimum bedrooms"><option value="">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
-      <button class="btn btn-gold" type="submit">Search Listings</button>
-    </form>
-    <p class="cs-note">Opens current listings on Realtor.com in a new tab.</p>
+</section>
+
+<section class="guide" id="olathe">
+  <div class="wrap">
+    <div class="g-head">
+      <div class="eyebrow">Community Guide</div>
+      <h2>Olathe</h2>
+      <p>One of Kansas's fastest-growing cities, with room to breathe, the Olathe school district, and new construction alongside settled, friendly neighborhoods.</p>
+    </div>
+    <div class="g-grid">
+      <div class="g-card"><h3>Schools</h3><ul><li>Olathe Public Schools (USD 233)</li><li>MidAmerica Nazarene University</li></ul></div>
+      <div class="g-card"><h3>Neighborhoods to know</h3><ul><li>Cedar Creek</li><li>Prairie Highlands</li><li>Stonebridge</li><li>Established streets near downtown</li></ul></div>
+      <div class="g-card"><h3>Shops &amp; errands</h3><ul><li>Olathe Pointe and Olathe Station</li><li>Downtown Olathe square</li><li>Mahaffie Stagecoach Stop &amp; Farm</li></ul></div>
+      <div class="g-card"><h3>Food &amp; fun</h3><ul><li>Lake Olathe Park, beach and trails</li><li>Ernie Miller Park &amp; Nature Center</li><li>Downtown Olathe eateries</li></ul></div>
+    </div>
+    <div class="g-foot">
+      <div class="g-search">
+        <div class="cs-label">Search homes for sale</div>
+        <form class="cs-form" data-area="Olathe_KS">
+          <select name="price" aria-label="Max price"><option value="">Any price</option><option value="300000">Under $300k</option><option value="400000">Under $400k</option><option value="500000">Under $500k</option><option value="650000">Under $650k</option><option value="800000">Under $800k</option><option value="1000000">Under $1M</option></select>
+          <select name="beds" aria-label="Minimum bedrooms"><option value="">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
+          <button class="btn btn-gold" type="submit">Search Listings</button>
+        </form>
+        <p class="cs-note">Opens current listings on Realtor.com in a new tab.</p>
+      </div>
+      <div class="g-links">
+        <a class="pc-go" href="contact.html">Ask Ashlee About Olathe &rarr;</a>
+        <a class="g-top" href="#map">&uarr; Back to the map</a>
+      </div>
+    </div>
   </div>
-</div>
-<div class="ccard" id="leawood">
-  <span class="btn btn-gold btn-sheer">Leawood</span>
-  <p>Tree-lined streets, timeless architecture, and easy access to Town Center. Quietly one of the metro's most desirable addresses.</p><a class="pc-go" href="contact.html">Ask Ashlee About Leawood &rarr;</a>
-  <div class="csearch">
-    <div class="cs-label">Search homes for sale</div>
-    <form class="cs-form" data-area="Leawood_KS">
-      <select name="price" aria-label="Max price"><option value="">Any price</option><option value="300000">Under $300k</option><option value="400000">Under $400k</option><option value="500000">Under $500k</option><option value="650000">Under $650k</option><option value="800000">Under $800k</option><option value="1000000">Under $1M</option></select>
-      <select name="beds" aria-label="Minimum bedrooms"><option value="">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
-      <button class="btn btn-gold" type="submit">Search Listings</button>
-    </form>
-    <p class="cs-note">Opens current listings on Realtor.com in a new tab.</p>
+</section>
+
+<section class="guide tint" id="lenexa">
+  <div class="wrap">
+    <div class="g-head">
+      <div class="eyebrow">Community Guide</div>
+      <h2>Lenexa</h2>
+      <p>City Center energy with suburban comfort. A favorite for buyers who want restaurants, trails, and an easy commute in every direction.</p>
+    </div>
+    <div class="g-grid">
+      <div class="g-card"><h3>Schools</h3><ul><li>Shawnee Mission Schools (USD 512)</li><li>Olathe Public Schools (USD 233)</li><li>USD 232 (De Soto) in western Lenexa</li></ul></div>
+      <div class="g-card"><h3>Neighborhoods to know</h3><ul><li>Falcon Ridge</li><li>Canyon Creek</li><li>Bristol Highlands</li><li>City Center flats and townhomes</li></ul></div>
+      <div class="g-card"><h3>Shops &amp; errands</h3><ul><li>Lenexa City Center</li><li>Lenexa Public Market</li><li>Everyday retail along 87th and 95th</li></ul></div>
+      <div class="g-card"><h3>Food &amp; fun</h3><ul><li>Food stalls at the Public Market</li><li>Great Lenexa BBQ Battle every June</li><li>Black Hoof Park and Lake Lenexa</li><li>Shawnee Mission Park next door</li></ul></div>
+    </div>
+    <div class="g-foot">
+      <div class="g-search">
+        <div class="cs-label">Search homes for sale</div>
+        <form class="cs-form" data-area="Lenexa_KS">
+          <select name="price" aria-label="Max price"><option value="">Any price</option><option value="300000">Under $300k</option><option value="400000">Under $400k</option><option value="500000">Under $500k</option><option value="650000">Under $650k</option><option value="800000">Under $800k</option><option value="1000000">Under $1M</option></select>
+          <select name="beds" aria-label="Minimum bedrooms"><option value="">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
+          <button class="btn btn-gold" type="submit">Search Listings</button>
+        </form>
+        <p class="cs-note">Opens current listings on Realtor.com in a new tab.</p>
+      </div>
+      <div class="g-links">
+        <a class="pc-go" href="contact.html">Ask Ashlee About Lenexa &rarr;</a>
+        <a class="g-top" href="#map">&uarr; Back to the map</a>
+      </div>
+    </div>
   </div>
-</div>
-<div class="ccard" id="shawnee">
-  <span class="btn btn-gold btn-sheer">Shawnee</span>
-  <p>Small-town feel inside the metro, with parks, lakes, and a growing downtown that keeps winning people over.</p><a class="pc-go" href="contact.html">Ask Ashlee About Shawnee &rarr;</a>
-  <div class="csearch">
-    <div class="cs-label">Search homes for sale</div>
-    <form class="cs-form" data-area="Shawnee_KS">
-      <select name="price" aria-label="Max price"><option value="">Any price</option><option value="300000">Under $300k</option><option value="400000">Under $400k</option><option value="500000">Under $500k</option><option value="650000">Under $650k</option><option value="800000">Under $800k</option><option value="1000000">Under $1M</option></select>
-      <select name="beds" aria-label="Minimum bedrooms"><option value="">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
-      <button class="btn btn-gold" type="submit">Search Listings</button>
-    </form>
-    <p class="cs-note">Opens current listings on Realtor.com in a new tab.</p>
+</section>
+
+<section class="guide" id="leawood">
+  <div class="wrap">
+    <div class="g-head">
+      <div class="eyebrow">Community Guide</div>
+      <h2>Leawood</h2>
+      <p>Tree-lined streets, timeless architecture, and easy access to Town Center. Quietly one of the metro's most desirable addresses.</p>
+    </div>
+    <div class="g-grid">
+      <div class="g-card"><h3>Schools</h3><ul><li>Blue Valley Schools (USD 229)</li><li>Shawnee Mission Schools (USD 512) in north Leawood</li></ul></div>
+      <div class="g-card"><h3>Neighborhoods to know</h3><ul><li>Hallbrook</li><li>Ironhorse</li><li>Old Leawood estates, 83rd to 103rd</li><li>Tomahawk Creek corridor</li></ul></div>
+      <div class="g-card"><h3>Shops &amp; errands</h3><ul><li>Town Center Plaza &amp; Crossing</li><li>Park Place</li><li>Mission Farms</li><li>One Nineteen</li></ul></div>
+      <div class="g-card"><h3>Food &amp; fun</h3><ul><li>Dining at Park Place and Town Center</li><li>Ironwoods Park and its amphitheater</li><li>Tomahawk Creek Trail</li></ul></div>
+    </div>
+    <div class="g-foot">
+      <div class="g-search">
+        <div class="cs-label">Search homes for sale</div>
+        <form class="cs-form" data-area="Leawood_KS">
+          <select name="price" aria-label="Max price"><option value="">Any price</option><option value="300000">Under $300k</option><option value="400000">Under $400k</option><option value="500000">Under $500k</option><option value="650000">Under $650k</option><option value="800000">Under $800k</option><option value="1000000">Under $1M</option></select>
+          <select name="beds" aria-label="Minimum bedrooms"><option value="">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
+          <button class="btn btn-gold" type="submit">Search Listings</button>
+        </form>
+        <p class="cs-note">Opens current listings on Realtor.com in a new tab.</p>
+      </div>
+      <div class="g-links">
+        <a class="pc-go" href="contact.html">Ask Ashlee About Leawood &rarr;</a>
+        <a class="g-top" href="#map">&uarr; Back to the map</a>
+      </div>
+    </div>
   </div>
-</div>
-<div class="ccard" id="prairie-village">
-  <span class="btn btn-gold btn-sheer">Prairie Village</span>
-  <p>Charming mid-century homes, walkable shops, and a true neighborhood feel minutes from the Plaza.</p><a class="pc-go" href="contact.html">Ask Ashlee About Prairie Village &rarr;</a>
-  <div class="csearch">
-    <div class="cs-label">Search homes for sale</div>
-    <form class="cs-form" data-area="Prairie-Village_KS">
-      <select name="price" aria-label="Max price"><option value="">Any price</option><option value="300000">Under $300k</option><option value="400000">Under $400k</option><option value="500000">Under $500k</option><option value="650000">Under $650k</option><option value="800000">Under $800k</option><option value="1000000">Under $1M</option></select>
-      <select name="beds" aria-label="Minimum bedrooms"><option value="">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
-      <button class="btn btn-gold" type="submit">Search Listings</button>
-    </form>
-    <p class="cs-note">Opens current listings on Realtor.com in a new tab.</p>
+</section>
+
+<section class="guide tint" id="shawnee">
+  <div class="wrap">
+    <div class="g-head">
+      <div class="eyebrow">Community Guide</div>
+      <h2>Shawnee</h2>
+      <p>Small-town feel inside the metro, with parks, lakes, and a growing downtown that keeps winning people over.</p>
+    </div>
+    <div class="g-grid">
+      <div class="g-card"><h3>Schools</h3><ul><li>Shawnee Mission Schools (USD 512)</li><li>USD 232 (De Soto) in western Shawnee</li></ul></div>
+      <div class="g-card"><h3>Neighborhoods to know</h3><ul><li>Grey Oaks</li><li>Woodsonia</li><li>New builds along Monticello Road</li><li>Established streets near downtown</li></ul></div>
+      <div class="g-card"><h3>Shops &amp; errands</h3><ul><li>Downtown Shawnee on Johnson Drive</li><li>Shawnee Town 1929</li><li>Centers along Shawnee Mission Parkway</li></ul></div>
+      <div class="g-card"><h3>Food &amp; fun</h3><ul><li>Shawnee Mission Park, marina, trails, and Theatre in the Park</li><li>Downtown breweries and cafes</li><li>Old Shawnee Days each June</li></ul></div>
+    </div>
+    <div class="g-foot">
+      <div class="g-search">
+        <div class="cs-label">Search homes for sale</div>
+        <form class="cs-form" data-area="Shawnee_KS">
+          <select name="price" aria-label="Max price"><option value="">Any price</option><option value="300000">Under $300k</option><option value="400000">Under $400k</option><option value="500000">Under $500k</option><option value="650000">Under $650k</option><option value="800000">Under $800k</option><option value="1000000">Under $1M</option></select>
+          <select name="beds" aria-label="Minimum bedrooms"><option value="">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
+          <button class="btn btn-gold" type="submit">Search Listings</button>
+        </form>
+        <p class="cs-note">Opens current listings on Realtor.com in a new tab.</p>
+      </div>
+      <div class="g-links">
+        <a class="pc-go" href="contact.html">Ask Ashlee About Shawnee &rarr;</a>
+        <a class="g-top" href="#map">&uarr; Back to the map</a>
+      </div>
+    </div>
   </div>
-</div>
-<div class="ccard" id="miami-county">
-  <span class="btn btn-gold btn-sheer">Miami County</span>
-  <p>Gardner, Spring Hill, and Louisburg along the metro's southern edge, with acreage, small-town main streets, and Hillsdale Lake nearby.</p><a class="pc-go" href="contact.html">Ask Ashlee About Miami County &rarr;</a>
-  <div class="csearch">
-    <div class="cs-label">Search homes for sale</div>
-    <form class="cs-form" data-area="Miami-County_KS">
-      <select name="price" aria-label="Max price"><option value="">Any price</option><option value="300000">Under $300k</option><option value="400000">Under $400k</option><option value="500000">Under $500k</option><option value="650000">Under $650k</option><option value="800000">Under $800k</option><option value="1000000">Under $1M</option></select>
-      <select name="beds" aria-label="Minimum bedrooms"><option value="">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
-      <button class="btn btn-gold" type="submit">Search Listings</button>
-    </form>
-    <p class="cs-note">Opens current listings on Realtor.com in a new tab.</p>
+</section>
+
+<section class="guide" id="prairie-village">
+  <div class="wrap">
+    <div class="g-head">
+      <div class="eyebrow">Community Guide</div>
+      <h2>Prairie Village</h2>
+      <p>Charming mid-century homes, walkable shops, and a true neighborhood feel minutes from the Plaza.</p>
+    </div>
+    <div class="g-grid">
+      <div class="g-card"><h3>Schools</h3><ul><li>Shawnee Mission School District (USD 512)</li></ul></div>
+      <div class="g-card"><h3>Neighborhoods to know</h3><ul><li>The original homes-association blocks</li><li>Corinth Hills</li><li>Newer homes at Meadowbrook Park</li></ul></div>
+      <div class="g-card"><h3>Shops &amp; errands</h3><ul><li>The Village Shops</li><li>Corinth Square</li></ul></div>
+      <div class="g-card"><h3>Food &amp; fun</h3><ul><li>Village and Corinth Square restaurants</li><li>Meadowbrook Park</li><li>Prairie Village Jazz Festival at Harmon Park</li></ul></div>
+    </div>
+    <div class="g-foot">
+      <div class="g-search">
+        <div class="cs-label">Search homes for sale</div>
+        <form class="cs-form" data-area="Prairie-Village_KS">
+          <select name="price" aria-label="Max price"><option value="">Any price</option><option value="300000">Under $300k</option><option value="400000">Under $400k</option><option value="500000">Under $500k</option><option value="650000">Under $650k</option><option value="800000">Under $800k</option><option value="1000000">Under $1M</option></select>
+          <select name="beds" aria-label="Minimum bedrooms"><option value="">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
+          <button class="btn btn-gold" type="submit">Search Listings</button>
+        </form>
+        <p class="cs-note">Opens current listings on Realtor.com in a new tab.</p>
+      </div>
+      <div class="g-links">
+        <a class="pc-go" href="contact.html">Ask Ashlee About Prairie Village &rarr;</a>
+        <a class="g-top" href="#map">&uarr; Back to the map</a>
+      </div>
+    </div>
   </div>
-</div>
-<div class="ccard" id="kansas-city">
-  <span class="btn btn-gold btn-sheer">Kansas City, KS</span>
-  <p>The Kansas side of the city, from urban lofts to historic neighborhoods, for buyers who want city life or investment potential.</p><a class="pc-go" href="contact.html">Ask Ashlee About Kansas City &rarr;</a>
-  <div class="csearch">
-    <div class="cs-label">Search homes for sale</div>
-    <form class="cs-form" data-area="Kansas-City_KS">
-      <select name="price" aria-label="Max price"><option value="">Any price</option><option value="300000">Under $300k</option><option value="400000">Under $400k</option><option value="500000">Under $500k</option><option value="650000">Under $650k</option><option value="800000">Under $800k</option><option value="1000000">Under $1M</option></select>
-      <select name="beds" aria-label="Minimum bedrooms"><option value="">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
-      <button class="btn btn-gold" type="submit">Search Listings</button>
-    </form>
-    <p class="cs-note">Opens current listings on Realtor.com in a new tab.</p>
+</section>
+
+<section class="guide tint" id="miami-county">
+  <div class="wrap">
+    <div class="g-head">
+      <div class="eyebrow">Community Guide</div>
+      <h2>Miami County &amp; South</h2>
+      <p>Gardner, Spring Hill, and Louisburg along the metro's southern edge, with acreage, small-town main streets, and Hillsdale Lake nearby.</p>
+    </div>
+    <div class="g-grid">
+      <div class="g-card"><h3>Schools</h3><ul><li>Louisburg (USD 416)</li><li>Paola (USD 368)</li><li>Spring Hill (USD 230) and Gardner-Edgerton (USD 231) near the county line</li></ul></div>
+      <div class="g-card"><h3>Towns to know</h3><ul><li>Louisburg</li><li>Paola and its historic square</li><li>Spring Hill and Gardner on the county line</li><li>Acreage and new-build subdivisions</li></ul></div>
+      <div class="g-card"><h3>Shops &amp; errands</h3><ul><li>Louisburg Cider Mill country store</li><li>Downtown Paola square</li><li>Main streets in Gardner and Spring Hill</li></ul></div>
+      <div class="g-card"><h3>Food &amp; fun</h3><ul><li>Hillsdale Lake, marina, trails, camping</li><li>Somerset Ridge Vineyard &amp; Winery</li><li>Ciderfest every fall</li></ul></div>
+    </div>
+    <div class="g-foot">
+      <div class="g-search">
+        <div class="cs-label">Search homes for sale</div>
+        <form class="cs-form" data-area="Miami-County_KS">
+          <select name="price" aria-label="Max price"><option value="">Any price</option><option value="300000">Under $300k</option><option value="400000">Under $400k</option><option value="500000">Under $500k</option><option value="650000">Under $650k</option><option value="800000">Under $800k</option><option value="1000000">Under $1M</option></select>
+          <select name="beds" aria-label="Minimum bedrooms"><option value="">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
+          <button class="btn btn-gold" type="submit">Search Listings</button>
+        </form>
+        <p class="cs-note">Opens current listings on Realtor.com in a new tab. Searches Miami County proper.</p>
+      </div>
+      <div class="g-links">
+        <a class="pc-go" href="contact.html">Ask Ashlee About Miami County &rarr;</a>
+        <a class="g-top" href="#map">&uarr; Back to the map</a>
+      </div>
+    </div>
   </div>
-</div>
+</section>
+
+<section class="guide" id="kansas-city">
+  <div class="wrap">
+    <div class="g-head">
+      <div class="eyebrow">Community Guide</div>
+      <h2>Kansas City, KS</h2>
+      <p>The Kansas side of the city, from urban lofts to historic neighborhoods, for buyers who want city life or investment potential.</p>
+    </div>
+    <div class="g-grid">
+      <div class="g-card"><h3>Schools</h3><ul><li>Kansas City Kansas Public Schools (USD 500)</li><li>Piper (USD 203)</li><li>Turner (USD 202)</li><li>KU Medical Center in Rosedale</li></ul></div>
+      <div class="g-card"><h3>Neighborhoods to know</h3><ul><li>Strawberry Hill</li><li>Piper</li><li>Rosedale</li><li>Village West area</li></ul></div>
+      <div class="g-card"><h3>Shops &amp; errands</h3><ul><li>Legends Outlets</li><li>Village West</li></ul></div>
+      <div class="g-card"><h3>Food &amp; fun</h3><ul><li>The original Joe's Kansas City Bar-B-Que</li><li>Taquerias along Central Avenue</li><li>Kansas Speedway and Children's Mercy Park</li><li>Wyandotte County Lake Park</li></ul></div>
+    </div>
+    <div class="g-foot">
+      <div class="g-search">
+        <div class="cs-label">Search homes for sale</div>
+        <form class="cs-form" data-area="Kansas-City_KS">
+          <select name="price" aria-label="Max price"><option value="">Any price</option><option value="300000">Under $300k</option><option value="400000">Under $400k</option><option value="500000">Under $500k</option><option value="650000">Under $650k</option><option value="800000">Under $800k</option><option value="1000000">Under $1M</option></select>
+          <select name="beds" aria-label="Minimum bedrooms"><option value="">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
+          <button class="btn btn-gold" type="submit">Search Listings</button>
+        </form>
+        <p class="cs-note">Opens current listings on Realtor.com in a new tab.</p>
+      </div>
+      <div class="g-links">
+        <a class="pc-go" href="contact.html">Ask Ashlee About Kansas City &rarr;</a>
+        <a class="g-top" href="#map">&uarr; Back to the map</a>
+      </div>
     </div>
   </div>
 </section>
@@ -212,6 +372,7 @@
   <a href="home-value.html">Home Value</a>
 </nav>
 <script src="assets/site.js?v=2"></script>
+<script src="assets/leaflet/leaflet.js"></script>
 <script>
 document.querySelectorAll('.cs-form').forEach(function(f){
   f.addEventListener('submit',function(e){
@@ -222,6 +383,38 @@ document.querySelectorAll('.cs-form').forEach(function(f){
     window.open('https://www.realtor.com/realestateandhomes-search/'+f.dataset.area+(segs.length?'/'+segs.join('/'):''),'_blank','noopener');
   });
 });
+
+(function(){
+  var el=document.getElementById('cmap');
+  if(!window.L){el.style.display='none';return;}
+  var SPOTS=[
+    {id:'overland-park',n:'Overland Park',c:[38.927,-94.669],d:'left'},
+    {id:'olathe',n:'Olathe',c:[38.881,-94.819],d:'left'},
+    {id:'lenexa',n:'Lenexa',c:[38.967,-94.774],d:'left'},
+    {id:'leawood',n:'Leawood',c:[38.909,-94.617],d:'right'},
+    {id:'shawnee',n:'Shawnee',c:[39.02,-94.72],d:'top'},
+    {id:'prairie-village',n:'Prairie Village',c:[38.992,-94.634],d:'right'},
+    {id:'miami-county',n:'Miami County',c:[38.59,-94.80],d:'bottom'},
+    {id:'kansas-city',n:'Kansas City, KS',c:[39.11,-94.67],d:'top'}
+  ];
+  var OFF={top:[0,-10],bottom:[0,10],left:[-11,0],right:[11,0]};
+  var map=L.map('cmap',{scrollWheelZoom:false,zoomSnap:.25});
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:16,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+  var pts=[];
+  SPOTS.forEach(function(s){
+    pts.push(s.c);
+    L.circleMarker(s.c,{radius:9,color:'#fff',weight:2,fillColor:'#647580',fillOpacity:1})
+      .addTo(map)
+      .bindTooltip(s.n,{permanent:true,direction:s.d,className:'lf-label',offset:OFF[s.d],interactive:true})
+      .on('click',function(){
+        var g=document.getElementById(s.id);
+        if(g)g.scrollIntoView({behavior:'smooth'});
+      });
+  });
+  map.fitBounds(pts,{padding:[36,36]});
+  map.on('focus',function(){map.scrollWheelZoom.enable();});
+  map.on('blur',function(){map.scrollWheelZoom.disable();});
+})();
 </script>
 </body>
 </html>
