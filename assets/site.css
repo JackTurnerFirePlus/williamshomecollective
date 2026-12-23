@@ -91,6 +91,9 @@ section{padding:68px 20px}
 .hero .eyebrow{color:var(--cream);font-weight:600;text-shadow:0 1px 8px rgba(0,0,0,.55)}
 .hero .btn-gold{background:rgba(163,100,56,.62);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);text-shadow:0 1px 6px rgba(0,0,0,.35)}
 .hero .btn-gold:hover{background:rgba(126,76,40,.78)}
+.hero.plain{min-height:0;background:var(--ink)}
+.hero.plain::after{content:none}
+.hero.plain .hero-inner{padding:72px 20px 48px}
 .hero h1{text-shadow:0 2px 24px rgba(21,21,21,.75)}
 .hero h1 em{color:#d8a87c}
 .hero p{color:#f0e9dc;max-width:52ch;margin-bottom:26px;font-size:1.04rem;text-shadow:0 1px 16px rgba(21,21,21,.7)}
