@@ -282,3 +282,13 @@ footer{background:var(--ink);color:#a69a8b;padding:54px 20px 40px;font-size:.82r
 .eho-line{max-width:620px;margin:0 auto;color:#a69a8b;font-size:.75rem}
 @media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.foot-grid{grid-template-columns:1fr;gap:26px}}
+
+/* Journey timeline (buy + sell process steps) */
+.tl{max-width:640px;margin:0 auto;position:relative;padding-left:4px}
+.tl-item{position:relative;padding:0 0 34px 58px}
+.tl-item:before{content:"";position:absolute;left:19px;top:40px;bottom:-6px;width:2px;background:var(--line)}
+.tl-item:last-child{padding-bottom:0}
+.tl-item:last-child:before{display:none}
+.tl-dot{position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--gold-deep);color:#fff;font-family:var(--serif);font-size:1.15rem;display:flex;align-items:center;justify-content:center}
+.tl-item h3{font-family:var(--serif);font-size:1.3rem;font-weight:600;line-height:1.25;padding-top:5px}
+.tl-item p{color:var(--ink-soft);font-size:.92rem;margin-top:6px}
