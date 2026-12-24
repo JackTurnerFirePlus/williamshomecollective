@@ -19,7 +19,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=15">
+<link rel="stylesheet" href="assets/leaflet/leaflet.css">
+<link rel="stylesheet" href="assets/site.css?v=16">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -145,33 +146,25 @@
     <div class="sec-head">
       <div class="eyebrow">Communities</div>
       <h2>Where in the metro fits you?</h2>
-      <p>Johnson County and beyond.</p>
+      <p>Tap a pin to open that community's local guide: schools, neighborhoods, shops, and food.</p>
     </div>
-    <div class="cards">
-      <a class="ccard" id="overland-park" href="communities.html#overland-park">
-  <span class="btn btn-gold btn-sheer">Overland Park</span>
-  <p>Top schools and sought-after streets.</p><span class="pc-go">Explore &rarr;</span>
-</a>
-      <a class="ccard" id="olathe" href="communities.html#olathe">
-  <span class="btn btn-gold btn-sheer">Olathe</span>
-  <p>Fast-growing, with room to breathe.</p><span class="pc-go">Explore &rarr;</span>
-</a>
-      <a class="ccard" id="leawood" href="communities.html#leawood">
-  <span class="btn btn-gold btn-sheer">Leawood</span>
-  <p>Timeless and tree-lined.</p><span class="pc-go">Explore &rarr;</span>
-</a>
-      <a class="ccard" id="lenexa" href="communities.html#lenexa">
-  <span class="btn btn-gold btn-sheer">Lenexa</span>
-  <p>City Center energy, suburban comfort.</p><span class="pc-go">Explore &rarr;</span>
-</a>
-      <a class="ccard" id="prairie-village" href="communities.html#prairie-village">
-  <span class="btn btn-gold btn-sheer">Prairie Village</span>
-  <p>Charming, walkable, mid-century.</p><span class="pc-go">Explore &rarr;</span>
-</a>
-      <a class="ccard" id="shawnee" href="communities.html#shawnee">
-  <span class="btn btn-gold btn-sheer">Shawnee</span>
-  <p>Small-town feel inside the metro.</p><span class="pc-go">Explore &rarr;</span>
-</a>
+    <div id="cmap" class="cmap" aria-label="Map of Kansas communities Ashlee serves"></div>
+    <div class="map-pills">
+      <a href="communities.html#overland-park">Overland Park</a>
+      <a href="communities.html#olathe">Olathe</a>
+      <a href="communities.html#lenexa">Lenexa</a>
+      <a href="communities.html#leawood">Leawood</a>
+      <a href="communities.html#shawnee">Shawnee</a>
+      <a href="communities.html#prairie-village">Prairie Village</a>
+      <a href="communities.html#gardner">Gardner</a>
+      <a href="communities.html#spring-hill">Spring Hill</a>
+      <a href="communities.html#hillsdale">Hillsdale</a>
+      <a href="communities.html#louisburg">Louisburg</a>
+      <a href="communities.html#basehor">Basehor</a>
+      <a href="communities.html#bonner-springs">Bonner Springs</a>
+      <a href="communities.html#piper">Piper</a>
+      <a href="communities.html#leavenworth">Leavenworth</a>
+      <a href="communities.html#lansing">Lansing</a>
     </div>
     <div class="sec-link"><a class="btn btn-line" href="communities.html">Explore All Communities</a></div>
   </div>
@@ -234,5 +227,7 @@
   <a href="home-value.html">Home Value</a>
 </nav>
 <script src="assets/site.js?v=2"></script>
+<script src="assets/leaflet/leaflet.js"></script>
+<script src="assets/map.js?v=1"></script>
 </body>
 </html>
