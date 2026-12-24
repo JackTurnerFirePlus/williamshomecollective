@@ -24,8 +24,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(243,237,226,.95);backdro
 .burger span{display:block;height:1.5px;background:var(--ink);border-radius:2px}
 .brand{text-decoration:none;color:var(--ink);line-height:1.15;margin-right:auto}
 .brand .b1{font-family:var(--serif);font-size:1.2rem;font-weight:600;letter-spacing:.04em;white-space:nowrap}
-.brand .b2{font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep)}
-.brand .b2 .brandname{text-transform:none}
+.brand .b2{font-size:.68rem;letter-spacing:.14em;color:var(--gold-deep)}
 .navlinks{display:flex;gap:20px;list-style:none;align-items:center}
 .navlinks a{text-decoration:none;color:var(--ink-soft);font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;padding:4px 0;border-bottom:1px solid transparent}
 .navlinks a:hover{color:var(--gold-deep)}
@@ -47,7 +46,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(243,237,226,.95);backdro
 @media(max-width:460px){
   .nav{padding:12px 14px;gap:10px}
   .brand .b1{font-size:.95rem}
-  .brand .b2{font-size:.52rem;letter-spacing:.18em}
+  .brand .b2{font-size:.6rem;letter-spacing:.1em}
   .nav-cta{padding:9px 12px;font-size:.66rem;letter-spacing:.06em}
   .burger{width:36px;height:36px;padding:8px}
 }
