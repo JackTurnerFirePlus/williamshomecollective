@@ -21,9 +21,10 @@
     {id:'piper',n:'Piper',c:[39.145,-94.855],d:'right'},
     {id:'leavenworth',n:'Leavenworth',c:[39.311,-94.922],d:'top'},
     {id:'lansing',n:'Lansing',c:[39.249,-94.90],d:'right'},
-    {id:'de-soto',n:'De Soto',c:[38.979,-95.016],d:'right'},
+    {id:'de-soto',n:'De Soto',c:[38.979,-95.016],d:'top'},
     {id:'eudora',n:'Eudora',c:[38.944,-95.099],d:'bottom'},
-    {id:'tonganoxie',n:'Tonganoxie',c:[39.110,-95.088],d:'top'}
+    {id:'tonganoxie',n:'Tonganoxie',c:[39.110,-95.088],d:'top'},
+    {id:'lawrence',n:'Lawrence',c:[38.972,-95.235],d:'bottom'}
   ];
   var OFF={top:[0,-8],bottom:[0,8],left:[-9,0],right:[9,0]};
   var map=L.map('cmap',{scrollWheelZoom:false,zoomSnap:.25});
