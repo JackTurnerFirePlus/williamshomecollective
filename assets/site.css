@@ -275,6 +275,8 @@ footer{background:var(--ink);color:#a69a8b;padding:54px 20px 40px;font-size:.82r
 .foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.2fr;gap:36px;margin-bottom:36px;text-align:left}
 .foot h4{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--mushroom);margin-bottom:12px;font-weight:500}
 .foot ul{list-style:none}
+.foot-cities{columns:2;column-gap:16px}
+.foot-cities li{break-inside:avoid}
 .foot a{color:#c8bfb1;text-decoration:none}
 .foot a:hover{color:var(--cream)}
 .fbrand{font-family:var(--serif);color:var(--cream);font-size:1.2rem;letter-spacing:.05em;margin-bottom:8px}
